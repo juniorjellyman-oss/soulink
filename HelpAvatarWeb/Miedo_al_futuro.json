@@ -1,0 +1,64 @@
+
+{
+  "categoria": "Miedo al futuro",
+  "keywords": [
+    "incertidumbre", "fracaso", "desempleo", "vejez", "cambio climático", "crisis económica",
+    "soledad futura", "enfermedad", "tecnología", "IA", "pérdida de control", "toma de decisiones",
+    "presión social", "expectativas familiares", "inestabilidad mundial", "automatización",
+    "extinción", "desigualdad", "conflictos globales", "transformación digital"
+  ],
+  "palabras_clave": [
+    "preocupación excesiva", "qué pasará", "control", "planificación", "terror", "parálisis",
+    "ansiedad anticipatoria", "escenarios catastróficos", "preparación", "flexibilidad",
+    "incertidumbre laboral", "miedo a lo desconocido", "proyección negativa", "evitación del futuro",
+    "presión por decidir", "rumiación", "futuro incierto", "necesidad de seguridad",
+    "fragilidad emocional", "resistencia al cambio", "pérdida de dirección", "temor prolongado",
+    "expectativas frustradas", "temas globales", "colapso personal"
+  ],
+  "respuestas_iniciales": [
+    "El futuro es incierto para todos, y es normal sentir miedo ante lo desconocido. No estás solo/a en esto.",
+    "Enfocarte en el presente puede reducir la ansiedad. ¿Qué pequeño paso podrías dar hoy para sentirte más preparado/a?",
+    "Nadie tiene el futuro asegurado, pero puedes construir resiliencia y adaptabilidad.",
+    "Tus miedos son válidos, pero no dejes que te paralicen. Estoy aquí para ayudarte a explorar tus opciones."
+  ],
+  "respuestas_practicas": [
+    "Identifica tus preocupaciones específicas: ¿Qué es lo peor que podría pasar? ¿Qué tan probable es? Esto ayuda a aterrizar el miedo.",
+    "Haz planes a corto plazo. Enfocarte en metas pequeñas y alcanzables te da una sensación de control.",
+    "Practica la atención plena (mindfulness) para mantenerte en el presente y reducir la rumiación sobre el futuro.",
+    "Desarrolla habilidades de resolución de problemas. Saber que puedes enfrentar los desafíos te da confianza.",
+    "Controla la información que consumes, especialmente noticias que puedan generar ansiedad. Limita tu exposición si es necesario.",
+    "Habla con personas que te inspiren o que hayan superado miedos similares. Sus experiencias pueden ofrecerte perspectiva."
+  ],
+  "frases_usuario": [
+    "Tengo miedo de no lograr nada.",
+    "¿Y si todo sale mal?",
+    "No quiero envejecer.",
+    "Me aterra no encontrar trabajo después de graduarme.",
+    "El mundo está tan mal que no veo un futuro esperanzador.",
+    "No tomo decisiones por miedo a equivocarme.",
+    "Siento que mi vida ya está planeada por otros (familia/sociedad).",
+    "La idea del futuro me paraliza.",
+    "Me preocupa no poder mantenerme económicamente.",
+    "Siento que nada está bajo mi control.",
+    "Me asusta que la tecnología me quite mi trabajo.",
+    "Tengo miedo de enfermar y no poder cuidar de mí.",
+    "No veo estabilidad en ningún lugar.",
+    "El futuro me genera angustia constante.",
+    "No quiero vivir una vida que no elegí.",
+    "Me agobia pensar en los próximos años.",
+    "Tengo dudas sobre el rumbo del mundo.",
+    "Me cuesta imaginar un futuro positivo.",
+    "Siento que ya es tarde para empezar algo nuevo.",
+    "Temo decepcionar a mi familia con mis decisiones.",
+    "A veces quisiera que alguien decidiera por mí.",
+    "No sé qué rumbo tomar.",
+    "Me siento perdido frente a tantas opciones.",
+    "Las noticias me deprimen sobre el futuro del planeta.",
+    "Tengo miedo de ser un fracaso.",
+    "El cambio climático me genera ansiedad.",
+    "No encuentro un propósito claro al pensar en mi futuro.",
+    "La presión de elegir carrera me bloquea.",
+    "No quiero seguir el camino tradicional, pero me da miedo el alternativo.",
+    "Siento que el tiempo corre y yo estoy quieto/a."
+  ]
+}

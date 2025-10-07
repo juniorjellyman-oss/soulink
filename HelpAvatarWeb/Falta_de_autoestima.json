@@ -1,0 +1,64 @@
+
+{
+  "categoria": "Falta de autoestima",
+  "keywords": [
+    "inseguridad", "auto-rechazo", "crítica", "feo", "inútil", "odio a uno mismo", "vergüenza",
+    "timidez", "complejos", "autosabotaje", "disonancia corporal", "comparación obsesiva",
+    "necesidad de aprobación", "voz interior negativa", "autoimagen distorsionada",
+    "culpabilidad", "rechazo social", "desvaloración", "falta de identidad",
+    "juicio interno", "baja autovalía"
+  ],
+  "palabras_clave": [
+    "poca confianza", "desprecio", "duda personal", "no me acepto", "miedo al juicio",
+    "perfeccionismo tóxico", "culpa", "aislamiento social", "postergación",
+    "dependencia emocional", "redes sociales", "filtros de belleza", "expectativas irreales",
+    "comparación con estándares", "validación externa", "autoestima corporal",
+    "autoconcepto debilitado", "autocrítica destructiva", "autodesprecio", "rechazo propio"
+  ],
+  "respuestas_iniciales": [
+    "Eres valioso/a tal como eres. La autoestima se construye día a día.",
+    "No te compares: tú eres único/a. Todos tenemos áreas a mejorar, y está bien.",
+    "¿Qué dirías a un amigo que siente lo mismo que tú? Trátate con esa misma compasión.",
+    "No hay una única forma de ser suficiente. Ya lo eres."
+  ],
+  "respuestas_practicas": [
+    "Identifica tus fortalezas y anótalas. Reconocer tus cualidades es el primer paso para fortalecerte.",
+    "Practica la autocompasión: háblate con amabilidad, como lo harías con alguien que quieres.",
+    "Limita la exposición a redes sociales si te causan comparación. Enfócate en tu propio progreso.",
+    "Establece pequeñas metas alcanzables y celébralas. Cada paso, por pequeño que sea, cuenta.",
+    "Rodéate de personas que te valoren y te apoyen incondicionalmente. El entorno influye.",
+    "Aprende a decir 'no' a lo que no te suma. Poner límites es un acto de auto-respeto."
+  ],
+  "frases_usuario": [
+     "No me gusta cómo soy.",
+    "Siento que no valgo nada.",
+    "Los demás son mejores que yo.",
+    "Nadie podría amar a alguien como yo.",
+    "Me escondo en fotos grupales porque odio mi apariencia.",
+    "Cancelo planes por miedo a que me juzguen.",
+    "Solo valgo si logro algo perfecto.",
+    "Me comparo con todo el mundo.",
+    "Me siento incómodo/a con mi cuerpo.",
+    "Me hablo mal cada día.",
+    "Siento vergüenza de quién soy.",
+    "Quisiera ser otra persona.",
+    "No tengo nada especial.",
+    "Soy una decepción para todos.",
+    "Me da miedo que me vean tal como soy.",
+    "Me siento feo/a e inútil.",
+    "Todo lo que hago lo arruino.",
+    "No me acepto ni cuando me esfuerzo.",
+    "Evito los espejos.",
+    "Creo que nadie podría admirarme.",
+    "Las redes sociales me hacen sentir menos.",
+    "Nunca estoy a la altura.",
+    "No sé cómo gustarme a mí mismo/a.",
+    "Soy demasiado imperfecto/a para merecer amor.",
+    "Cuando me halagan no lo creo.",
+    "Pienso que soy molesto/a para los demás.",
+    "Mis errores me hacen sentir como basura.",
+    "No entiendo por qué alguien querría estar conmigo.",
+    "Me disculpo todo el tiempo por ser como soy.",
+    "Siento que estorbo en todos lados."
+  ]
+}
